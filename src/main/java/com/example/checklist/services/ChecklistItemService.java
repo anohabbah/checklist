@@ -32,4 +32,8 @@ public class ChecklistItemService {
     repository.updateComplete(id, complete);
     return repository.findById(id).orElseThrow(() -> new RuntimeException("Checklist item not found"));
   }
+
+  public void delete(Long id) {
+    repository.deleteById(id);
+  }
 }
